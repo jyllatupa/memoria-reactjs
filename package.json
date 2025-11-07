@@ -34,5 +34,9 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
-  }
+  },
+  "description": "<img src=\"https://i.ibb.co/sCTgtCx/tablero-completo.png\" alt=\"memo\" width=\"400\"/>",
+  "main": "index.js",
+  "author": "",
+  "license": "ISC"
 }
